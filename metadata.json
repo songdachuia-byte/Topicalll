@@ -1,0 +1,5 @@
+{
+  "name": "Topicall",
+  "description": "An intelligent study assistant that matches textbook topics with relevant exam questions.",
+  "requestFramePermissions": []
+}
